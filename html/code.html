@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find the Correct Shape</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', sans-serif;
+      text-align: center;
+      background-color: #f0f8ff;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    #question {
+      font-size: 24px;
+      margin: 20px;
+    }
+
+    .shapes {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .shape {
+      width: 100px;
+      height: 100px;
+      display: inline-block;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .shape:hover {
+      transform: scale(1.1);
+    }
+
+    .circle {
+      background-color: #FF6B6B;
+      border-radius: 50%;
+    }
+
+    .square {
+      background-color: #4ECDC4;
+    }
+
+    .triangle {
+      width: 0;
+      height: 0;
+      border-left: 50px solid transparent;
+      border-right: 50px solid transparent;
+      border-bottom: 100px solid #FFD93D;
+      background-color: transparent;
+    }
+
+    #score {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #555;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 22px;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔺 Find the Correct Shape!</h1>
+  <div id="question">Click the: <strong id="targetShape">Circle</strong></div>
+
+  <div class="shapes">
+    <div class="shape circle" onclick="checkAnswer('Circle')"></div>
+    <div class="shape square" onclick="checkAnswer('Square')"></div>
+    <div class="shape triangle" onclick="checkAnswer('Triangle')"></div>
+  </div>
+
+  <div id="score">Score: 0</div>
+  <div id="message"></div>
+
+  <script>
+    const shapes = ["Circle", "Square", "Triangle"];
+    let score = 0;
+
+    function newQuestion() {
+      const random = shapes[Math.floor(Math.random() * shapes.length)];
+      document.getElementById("targetShape").innerText = random;
+    }
+
+    function checkAnswer(shapeClicked) {
+      const correct = document.getElementById("targetShape").innerText;
+
+      if (shapeClicked === correct) {
+        score++;
+        document.getElementById("message").innerText = "✅ Correct!";
+      } else {
+        document.getElementById("message").innerText = "❌ Try Again!";
+      }
+
+      document.getElementById("score").innerText = "Score: " + score;
+
+      if (score >= 5) {
+        document.getElementById("message").innerText = "🎉 You are a Shape Master!";
+      } else {
+        setTimeout(() => {
+          newQuestion();
+          document.getElementById("message").innerText = "";
+        }, 1000);
+      }
+    }
+
+    // Start the game
+    newQuestion();
+  </script>
+</body>
+</html>

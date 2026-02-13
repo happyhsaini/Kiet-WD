@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bookstore</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Top Frame -->
+        <header class="top-frame">
+            <img src="logo.png" alt="Logo" class="logo">
+            <h1>Online Bookstore</h1>
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="loadPage('home')">Home</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('login')">Login</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('registration')">Registration</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('catalogue')">Catalogue</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('cart')">Cart</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Frame (Navigation) -->
+            <aside class="left-frame">
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="loadPage('cse')">CSE</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('ece')">ECE</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('eee')">EEE</a></li>
+                    <li><a href="javascript:void(0)" onclick="loadPage('civil')">CIVIL</a></li>
+                </ul>
+            </aside>
+
+            <!-- Right Frame (Content Area) -->
+            <section class="right-frame">
+                <div id="content">
+                    <h2>Welcome to the Online Bookstore!</h2>
+                    <p>This is a platform where you can browse books, register, login, and manage your cart.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

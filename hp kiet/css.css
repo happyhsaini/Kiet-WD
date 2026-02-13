@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+.navbar {
+    display: flex;
+    background-color: bisque;
+    color: aliceblue;
+    padding: 10px 20px;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: fixed; /* Keep navbar fixed at the top */
+    top: 0;
+    z-index: 1000; /* Ensure navbar stays on top of the sidebar */
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 15px;
+    transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.navbar img {
+    height: 40px;
+    width: auto;
+    text-align: center;
+}
+
+.sidebar {
+    background-color: rgb(249, 249, 207);
+    padding: 20px;
+    height: 100vh;
+    width: 200px;
+    position: fixed; 
+    left: 0; 
+    box-sizing: border-box;
+    
+}
+.sidebar h2{
+
+    padding: 20px;
+}
+.sidebar a {
+    display: block;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: left center;
+    left: 0; 
+    
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+.main {
+    margin-left: 220px; 
+    margin-top: 70px; 
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    width: 500px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #4CAF50;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-align: left;
+    color: #555;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-bottom: 9px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    background-color: #4CAF50;
+    width: 20%;
+    font-size: 15px;
+}
+
+

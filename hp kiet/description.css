@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#top-frame {
+    height: 100px;
+    background-color: #f4a460;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+#top-frame nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+}
+
+#top-frame nav a:hover {
+    text-decoration: underline;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background-color: #f4a460;
+    color: white;
+    text-align: center;
+}
+
+.description {
+    text-align: left;
+    font-size: 16px;
+    padding: 15px;
+    color: #333;
+}
+
+/* Row Styling */
+td {
+    text-align: center;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+/* Hover Effects */
+table tr:hover {
+    background-color: #f9f9f9;
+}
